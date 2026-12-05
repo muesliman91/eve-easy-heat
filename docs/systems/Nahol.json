@@ -10,16 +10,16 @@
     "pod_kills": 0
   },
   "totals_24h": {
-    "jumps": 96,
+    "jumps": 126,
     "npc_kills": 56,
     "ship_kills": 0,
     "pod_kills": 0
   },
   "totals_7d": {
-    "jumps": 794,
+    "jumps": 824,
     "npc_kills": 671,
     "ship_kills": 0,
     "pod_kills": 0
   },
-  "snapshot_count": 1165
+  "snapshot_count": 1166
 }
