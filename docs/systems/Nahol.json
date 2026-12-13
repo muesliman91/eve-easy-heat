@@ -4,22 +4,22 @@
   "security": 0.6,
   "region": "Kor-Azor",
   "current": {
-    "jumps": 20,
-    "npc_kills": 46,
+    "jumps": 24,
+    "npc_kills": 13,
     "ship_kills": 0,
     "pod_kills": 0
   },
   "totals_24h": {
-    "jumps": 100,
-    "npc_kills": 46,
+    "jumps": 90,
+    "npc_kills": 59,
     "ship_kills": 0,
     "pod_kills": 0
   },
   "totals_7d": {
-    "jumps": 586,
-    "npc_kills": 630,
+    "jumps": 535,
+    "npc_kills": 573,
     "ship_kills": 0,
     "pod_kills": 0
   },
-  "snapshot_count": 1198
+  "snapshot_count": 1199
 }
